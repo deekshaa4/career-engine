@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+private/
+profiles/
+applications/
+*.docx
+*.pdf
+*.pem
+*.key
+*.zip

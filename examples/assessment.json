@@ -1,0 +1,11 @@
+{
+  "active_candidate": "demo-a",
+  "profile_candidate": "demo-a",
+  "output": "assessment",
+  "hard_gates": {"eligibility": "pass"},
+  "scores": {"duties": 32, "tools": 18, "seniority": 16, "communication": 12},
+  "evidence": [
+    {"candidate": "demo-a", "requirement": "SQL reporting", "essential": true, "status": "direct"},
+    {"candidate": "demo-a", "requirement": "Production ETL", "essential": false, "status": "unknown"}
+  ]
+}
